@@ -26,3 +26,4 @@
 
 - LinkedIn: https://www.linkedin.com/in/leonardo-fossi-ai/
 - Operator: Leonardo Fossi, owner-operator. Nine years in design and production operations; runs outbound follow-up systems daily inside a US commercial print operation.
+- Spanish version: /es/ (full Spanish edition of every page, linked with hreflang).
