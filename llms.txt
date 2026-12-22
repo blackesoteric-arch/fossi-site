@@ -1,0 +1,28 @@
+# FOSSI — Quote follow-up operations for service businesses
+
+> FOSSI helps service businesses stop losing jobs after the quote goes out. One named owner per open quote, a written Day 2 / 5 / 10 follow-up sequence, and a weekly review of every open estimate. Remote-first and async; no website required to start.
+
+## Who it is for
+
+- Service businesses that send quotes or estimates and lose them to follow-up gaps: home services, trades, production and creative services.
+- Owners who want a system, not more reminders in someone else's inbox.
+
+## Services
+
+- Diagnostic: short form plus video review of the quote flow, one-page readout with do / do-not next steps, written check-in at day 14. Delivery in 5 business days. One pipeline: quotes.
+- Blueprint + Setup: 90-day written plan with Day 2 / 5 / 10 messages word-for-word, one named owner per quote, lost-reason logging (price / timing / no response), weekly review of quotes untouched for more than 7 days, templates loaded in the client's Gmail, CRM or spreadsheet, 1-page checklist, short training videos.
+- Monthly Operations: open-quote monitoring (one pipeline, capped volume), follow-up drafts prepared for the business owner's approval, weekly written report, monthly async review. Pilot of 90 days, then month-to-month and cancelable.
+- B2B Email Campaigns: outbound sequences to the client's own prospect list from the client's authenticated domain, with unsubscribe handling and reply triage prepared for owner approval.
+- Websites (add-on): design, build and maintenance only when a diagnosis shows a real website problem, delivered project-based.
+
+## Operating principles
+
+- The business owner approves every message before it sends.
+- Every open quote has one named owner and a dated next touch.
+- Remote and async by default: form, recorded video review, written documents. No site visits.
+- No fabricated results: process and deliverables are described; sales outcomes are never guaranteed.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/leonardo-fossi-ai/
+- Operator: Leonardo Fossi, owner-operator. Nine years in design and production operations; runs outbound follow-up systems daily inside a US commercial print operation.
