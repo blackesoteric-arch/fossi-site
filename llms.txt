@@ -1,29 +1,35 @@
-# FOSSI — Quote follow-up operations for service businesses
+# FOSSI — Request follow-up operations for walk-in service businesses
 
-> FOSSI helps service businesses stop losing jobs after the quote goes out. One named owner per open quote, a clock for every stage of the request, and a weekly review of every open estimate. Remote-first and async; no website required to start.
+> FOSSI is operated by Leonardo Fossi (owner-operator, remote-first). I review the messages and requests a walk-in business already receives — WhatsApp Business and the in-store register — that are left without a reply or a next step. One named owner on the client's side, a clock for every stage, templates the owner approves once, and a weekly written review of requests untouched past their stage clock. No website required to start. Email and cold outbound are not part of v1.
 
 ## Who it is for
 
-- Service businesses that send quotes or estimates and lose them to follow-up gaps: home services, trades, production and creative services.
+- Walk-in residential service businesses (v1 track): independent wash & fold laundromats and similar counter businesses where requests arrive by WhatsApp or at the counter and can sit unanswered, especially outside opening hours.
 - Owners who want a system, not more reminders in someone else's inbox.
+- Commercial/B2B contract work is a separate future track, not part of v1.
 
 ## Services
 
-- Diagnostic: short form plus video review of the quote flow, one-page readout with do / do-not next steps, written check-in at day 14. Delivery in 5 business days. One pipeline: quotes.
-- Blueprint + Setup: 90-day written plan with stage messages word-for-word, one named owner per quote, lost-reason logging (price / timing / no response), weekly review of quotes untouched for more than 7 days, templates loaded in the client's Gmail, CRM or spreadsheet, 1-page checklist, short training videos.
-- Monthly Operations: open-quote monitoring (one pipeline, capped volume), pre-approved templates with exceptions escalated to the owner, weekly written report, monthly async review. Pilot of 90 days, then month-to-month and cancelable.
-- Reactivation: existing customers only, with a written consent/opt-out rule and maximum frequency; cold outbound campaigns are not part of v1.
-- Websites (add-on): design, build and maintenance only when a diagnosis shows a real website problem, delivered project-based.
+- Diagnostic: short form plus video review of how requests arrive today, one-page readout (do / do-not next steps) with a mandatory sample-counts annex of 7-14 days (requests by channel, out-of-hours, no-reply, first-response times, repeat cycle, ticket and margin from the client's own numbers — never estimated by FOSSI), written check-in at day 14. Delivery in 5 business days. Fit check: if the recoverable value (qualified unanswered requests x observed conversion x contribution margin) does not cover the monthly operation, FOSSI says so plainly and recommends not buying it.
+- Blueprint + Setup: 90-day written plan with stage messages word-for-word (new request, confirmation, post-service check, return by the measured repeat cycle — no fixed Day 2/5/10 cadence), one named owner plus a named opening-hour backup, lost-reason logging, weekly review of requests untouched past their stage clock, templates made ready in the client's WhatsApp Business and request register, 1-page checklist, short training videos. Templates are pre-approved once by the business owner; their team sends inside them without case-by-case approval; exceptions (off-template text, off-list price, discounts, complaints, amounts over the client's threshold) escalate to the owner.
+- Monthly Operations: Leonardo monitors the queue behind the pre-approved templates (one residential track, volume caps agreed in the signed proposal): opening-hour replies, stage clocks against the client's baseline, weekly written report, monthly async review. Response-time commitments are only promised after a real verified test in that business. Pilot of 90 days, then month-to-month and cancelable.
+- Reactivation: existing customers only, by WhatsApp, with a written consent/opt-out rule (opt-out honored immediately) and a maximum frequency. Cold outbound campaigns are not part of v1.
+- Websites (add-on): design, build and maintenance only when a diagnosis shows a real website problem, delivered project-based through a web partner; never bundled silently.
 
 ## Operating principles
 
-- The business owner approves every message before it sends.
-- Every open quote has one named owner and a dated next touch.
-- Remote and async by default: form, recorded video review, written documents. No site visits.
-- No fabricated results: process and deliverables are described; sales outcomes are never guaranteed.
+- The business owner approves the template catalog once; staff send inside approved templates without case-by-case approval; only exceptions escalate.
+- Every open request has one named owner and a dated next step inside its stage clock.
+- Access is delegated and revocable (client-owned WhatsApp Business number); credentials are never shared.
+- Remote and async by default: form, recorded video review, written documents. No site visits or in-person observation in v1.
+- No fabricated results: process and deliverables are described; sales outcomes are never guaranteed, and no response-time promise is made before a verified test per client.
+
+## Site status
+
+- Staging preview on GitHub Pages (noindex). The contact form is a demo without backend: submissions are not sent or stored. Real contact: Leonardo Fossi on LinkedIn.
 
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/leonardo-fossi-ai/
-- Operator: Leonardo Fossi, owner-operator. Nine years in design and production operations; runs outbound follow-up systems daily inside a US commercial print operation.
+- Operator: Leonardo Fossi, owner-operator. Nine years in design and production operations; runs outbound follow-up systems daily inside a US commercial print operation (proof of method, not the offer).
 - Spanish version: /es/ (full Spanish edition of every page, linked with hreflang).

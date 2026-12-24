@@ -96,7 +96,7 @@
         return;
       }
       if(ok){
-        ok.textContent = 'Thanks — we will be in touch within one business day.';
+        ok.textContent = 'Demo form — nothing was sent. Please message Leonardo on LinkedIn to start a real conversation.';
         ok.classList.add('show');
       }
       form.reset();
