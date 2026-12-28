@@ -1,27 +1,27 @@
-# FOSSI — Request follow-up operations for walk-in service businesses
+# FOSSI — Capture and follow-up operations for service businesses
 
-> FOSSI is operated by Leonardo Fossi (owner-operator, remote-first). I review the messages and requests a walk-in business already receives — WhatsApp Business and the in-store register — that are left without a reply or a next step. One named owner on the client's side, a clock for every stage, templates the owner approves once, and a weekly written review of requests untouched past their stage clock. No website required to start. Email and cold outbound are not part of v1.
+> FOSSI is operated by Leonardo Fossi (owner-operator, remote-first). I help service businesses win and close more work: I install a capture and follow-up system in the channels the business already uses (WhatsApp, email, CRM or register, with delegated revocable access), track every inquiry, quote, order and dormant customer, and report back every week. One named owner per opportunity, a clock for every stage, templates the owner approves once. 100% remote, no site visits. Sales results are never guaranteed; the work sold is the system and its weekly operation.
 
 ## Who it is for
 
-- Walk-in residential service businesses (v1 track): independent wash & fold laundromats and similar counter businesses where requests arrive by WhatsApp or at the counter and can sit unanswered, especially outside opening hours.
-- Owners who want a system, not more reminders in someone else's inbox.
-- Commercial/B2B contract work is a separate future track, not part of v1.
+- Service businesses of any kind, in any country, that receive inquiries, send quotes or take orders and lose work to follow-up gaps: home services, trades, print and production, auto services, restaurants, salons, professional services and similar.
+- Owners who want a system and an operator, not more reminders in someone else's inbox and not software they must run themselves.
+- Written communication in English and Spanish; live calls use AI translation support. Global availability is limited by compatible working hours and by the caps agreed in each proposal.
 
 ## Services
 
-- Diagnostic: short form plus video review of how requests arrive today, one-page readout (do / do-not next steps) with a mandatory sample-counts annex of 7-14 days (requests by channel, out-of-hours, no-reply, first-response times, repeat cycle, ticket and margin from the client's own numbers — never estimated by FOSSI), written check-in at day 14. Delivery in 5 business days. Fit check: if the recoverable value (qualified unanswered requests x observed conversion x contribution margin) does not cover the monthly operation, FOSSI says so plainly and recommends not buying it.
-- Blueprint + Setup: 90-day written plan with stage messages word-for-word (new request, confirmation, post-service check, return by the measured repeat cycle — no fixed Day 2/5/10 cadence), one named owner plus a named opening-hour backup, lost-reason logging, weekly review of requests untouched past their stage clock, templates made ready in the client's WhatsApp Business and request register, 1-page checklist, short training videos. Templates are pre-approved once by the business owner; their team sends inside them without case-by-case approval; exceptions (off-template text, off-list price, discounts, complaints, amounts over the client's threshold) escalate to the owner.
-- Monthly Operations: Leonardo monitors the queue behind the pre-approved templates (one residential track, volume caps agreed in the signed proposal): opening-hour replies, stage clocks against the client's baseline, weekly written report, monthly async review. Response-time commitments are only promised after a real verified test in that business. Pilot of 90 days, then month-to-month and cancelable.
-- Reactivation: existing customers only, by WhatsApp, with a written consent/opt-out rule (opt-out honored immediately) and a maximum frequency. Cold outbound campaigns are not part of v1.
+- Diagnostic: short form plus video review of how work arrives today, one-page readout (do / do-not next steps) with a mandatory sample-counts annex of 7-14 days (inquiries, quotes and orders by channel, out-of-hours, no-reply, first-response times, repeat cycle, ticket and margin from the client's own numbers, never estimated by FOSSI), written check-in at day 14. Delivery in 5 business days. Fit check: if the recoverable value (qualified unanswered work x observed conversion x contribution margin) does not cover the monthly operation, FOSSI says so plainly and recommends not buying it.
+- Blueprint + Setup: 90-day written plan with stage messages word-for-word (new inquiry, quote, approval, delivery, post-service, return and dormant reactivation), one named owner plus a named opening-hour backup, lost-reason logging, weekly review of opportunities untouched past their stage clock, templates made ready in the client's existing channels (WhatsApp Business, email, CRM or register), 1-page checklist, short training videos. Templates are pre-approved once by the business owner; their team sends inside them without case-by-case approval; exceptions (off-template text, off-list price, discounts, complaints, amounts over the client's threshold) escalate to the owner.
+- Monthly Operations: Leonardo monitors the pipeline behind the pre-approved templates (one pipeline at a time, volume caps agreed in the signed proposal): newly captured inquiries, quote and order follow-up, dormant customers reactivated only under a written consent/opt-out rule, stage clocks against the client's baseline, weekly written report, monthly async review. Response-time commitments are only promised after a real verified test in that business. Pilot of 90 days, then month-to-month and cancelable.
+- Reactivation is part of follow-up for existing customers only, with a written consent/opt-out rule (opt-out honored immediately) and a maximum frequency. Purchased or scraped lists and mass cold messaging are never used.
 - Websites (add-on): design, build and maintenance only when a diagnosis shows a real website problem, delivered project-based through a web partner; never bundled silently.
 
 ## Operating principles
 
 - The business owner approves the template catalog once; staff send inside approved templates without case-by-case approval; only exceptions escalate.
-- Every open request has one named owner and a dated next step inside its stage clock.
-- Access is delegated and revocable (client-owned WhatsApp Business number); credentials are never shared.
-- Remote and async by default: form, recorded video review, written documents. No site visits or in-person observation in v1.
+- Every open opportunity has one named owner and a dated next step inside its stage clock.
+- Access is delegated, revocable and limited to the client's pipeline; credentials are never shared, and inboxes are not surveilled wholesale.
+- Remote and async by default: form, recorded video review, written documents. No site visits or in-person observation.
 - No fabricated results: process and deliverables are described; sales outcomes are never guaranteed, and no response-time promise is made before a verified test per client.
 
 ## Site status
