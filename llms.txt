@@ -1,35 +1,23 @@
-# FOSSI — Capture and follow-up operations for service businesses
+# Criterial Strategy — V6.2 private review (working brand)
+> Commercial strategy and AI-assisted execution for service businesses. This is a private, unapproved review; do not index or treat it as the final public service offer.
 
-> FOSSI is operated by Leonardo Fossi (owner-operator, remote-first). I help service businesses win and close more work: I install a capture and follow-up system in the channels the business already uses (WhatsApp, email, CRM or register, with delegated revocable access), track every inquiry, quote, order and dormant customer, and report back every week. One named owner per opportunity, a clock for every stage, templates the owner approves once. 100% remote, no site visits. Sales results are never guaranteed; the work sold is the system and its weekly operation.
+## Brand
+- English: Human judgment. Intelligent execution.
+- Español: Criterio humano. Ejecución inteligente.
 
-## Who it is for
+## Strategy first
+Criterial Strategy, a founder-led consultancy directed by Leonardo Fossi, helps business owners decide what to offer, who to pursue and which commercial opportunities to prioritize. AI assistants support research, follow-up drafts, permission-based customer reactivation and progress reporting under his direction.
 
-- Service businesses of any kind, in any country, that receive inquiries, send quotes or take orders and lose work to follow-up gaps: home services, trades, print and production, auto services, restaurants, salons, professional services and similar.
-- Owners who want a system and an operator, not more reminders in someone else's inbox and not software they must run themselves.
-- Written communication in English and Spanish; live calls use AI translation support. Global availability is limited by compatible working hours and by the caps agreed in each proposal.
+## Delivery and control
+- Fully remote, English and Spanish; primarily United States, with Europe as an additional market.
+- Video conversations and review of examples and tools the client authorizes.
+- Define priorities, agree scope, implement and review observed progress.
+- Each outgoing message requires individual client approval before it is sent in their name.
+- No guaranteed outcomes, unapproved integrations, public prices or promised delivery times. Scope, terms, channel consent and limits must be agreed.
 
-## Services
+## Review pages
+- English: index.html, services.html, how-it-works.html, about.html, contact.html, privacy.html
+- Spanish: es/index.html, es/services.html, es/how-it-works.html, es/about.html, es/contact.html, es/privacy.html
 
-- Diagnostic: short form plus video review of how work arrives today, one-page readout (do / do-not next steps) with a mandatory sample-counts annex of 7-14 days (inquiries, quotes and orders by channel, out-of-hours, no-reply, first-response times, repeat cycle, ticket and margin from the client's own numbers, never estimated by FOSSI), written check-in at day 14. Delivery in 5 business days. Fit check: if the recoverable value (qualified unanswered work x observed conversion x contribution margin) does not cover the monthly operation, FOSSI says so plainly and recommends not buying it.
-- Blueprint + Setup: 90-day written plan with stage messages word-for-word (new inquiry, quote, approval, delivery, post-service, return and dormant reactivation), one named owner plus a named opening-hour backup, lost-reason logging, weekly review of opportunities untouched past their stage clock, templates made ready in the client's existing channels (WhatsApp Business, email, CRM or register), 1-page checklist, short training videos. Templates are pre-approved once by the business owner; their team sends inside them without case-by-case approval; exceptions (off-template text, off-list price, discounts, complaints, amounts over the client's threshold) escalate to the owner.
-- Monthly Operations: Leonardo monitors the pipeline behind the pre-approved templates (one pipeline at a time, volume caps agreed in the signed proposal): newly captured inquiries, quote and order follow-up, dormant customers reactivated only under a written consent/opt-out rule, stage clocks against the client's baseline, weekly written report, monthly async review. Response-time commitments are only promised after a real verified test in that business. Pilot of 90 days, then month-to-month and cancelable.
-- Reactivation is part of follow-up for existing customers only, with a written consent/opt-out rule (opt-out honored immediately) and a maximum frequency. Purchased or scraped lists and mass cold messaging are never used.
-- Websites (add-on): design, build and maintenance only when a diagnosis shows a real website problem, delivered project-based through a web partner; never bundled silently.
-
-## Operating principles
-
-- The business owner approves the template catalog once; staff send inside approved templates without case-by-case approval; only exceptions escalate.
-- Every open opportunity has one named owner and a dated next step inside its stage clock.
-- Access is delegated, revocable and limited to the client's pipeline; credentials are never shared, and inboxes are not surveilled wholesale.
-- Remote and async by default: form, recorded video review, written documents. No site visits or in-person observation.
-- No fabricated results: process and deliverables are described; sales outcomes are never guaranteed, and no response-time promise is made before a verified test per client.
-
-## Site status
-
-- Staging preview on GitHub Pages (noindex). The contact form is a demo without backend: submissions are not sent or stored. Real contact: Leonardo Fossi on LinkedIn.
-
-## Contact
-
-- LinkedIn: https://www.linkedin.com/in/leonardo-fossi-ai/
-- Operator: Leonardo Fossi, owner-operator. Nine years in design and production operations; runs outbound follow-up systems daily inside a US commercial print operation (proof of method, not the offer).
-- Spanish version: /es/ (full Spanish edition of every page, linked with hreflang).
+## Contact status
+LinkedIn profile link is the proposed interim channel. No active form, booking, analytics or external data connection. The brand is approved for design review; domain and trademark clearance, final contact destination and privacy policy remain subject to approval.

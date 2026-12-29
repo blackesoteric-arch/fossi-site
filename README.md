@@ -1,119 +1,29 @@
-# Consulting HTML Template
+# V6.2 — Criterial Strategy | Private review (working brand)
 
-A premium, framework-free HTML/CSS/vanilla-JS template for a boutique strategy advisory. Built bespoke from the subject — boardroom identity, not a recolored scaffold. Ink, slate, and electric blue; KPI cards, dark approach loop, and deck-slide reveals.
+This candidate evolves the existing HTML/CSS/vanilla JS multipage repository from main commit `bab1566b039051c694a7708f76715a0e5f3c9cb4`. It retains established routes plus bilingual How it works and Privacy review notices. The original main branch is not modified. No new framework, hosting, booking integration or analytics.
 
-**Live preview:** `index.html` (open in browser)  
-**Stack:** HTML5 · CSS3 (custom properties, Grid, Flex) · Vanilla JS (no build step)  
-**Fonts:** Instrument Serif (display) · Inter (body) · Newsreader (fallback serif) — via Google Fonts  
-**License:** MIT — use commercially, modify freely.
+## Review
+Open `index.html` in a browser; choose EN/ES in the header. No build step or internet connection is required to view the site. The optional LinkedIn link opens an external site. Copy-message button copies only the example (clipboard availability depends on browser).
 
----
+## Status
+This is a design review, **not approved for public deployment**. Criterial Strategy is the approved design-review identity, not a cleared trademark or approved domain. All pages have noindex/nofollow/noarchive; robots.txt disallows crawling (these are not access control). Keep the demo offline/private. The old images remain in assets/img for rollback but are not referenced by the new pages. V6 hero is an illustrative image, not a client or team photo.
+## Files
+- 12 static HTML pages (six per language)
+- Shared CSS/vanilla JavaScript, local fonts, image, llms.txt, robots.txt
+- DM Sans and Manrope local fonts, licenses in assets/fonts
+## Release gates
+Approval of exact public copy and scope, operational contact destination, final privacy policy, verified permissions/consent/limits, domain and SEO URL configuration, independent QA and explicit launch approval. Purpose-built private review: no form or automated sending, no data destinations.
+## Rollback
+Original main commit and existing staging remain untouched. Compare the candidate with snapshot commit above. Do not merge or enable Pages until approved.
 
-## 📸 Screenshot
+## Verification notes
+See QA_V6.1.md and QA_V6.md (earlier baseline). Static checks passed; live browser rendering, keyboard and mobile behavior remain unverified because the available browser could not reach the local environment. The separate HTML review file embeds the same 12 pages for convenient navigation; the ZIP is the intended source candidate.
 
-![Homepage Preview](screenshot.png)
+## V6.1 revision
+Leonardo liked the V6 first impression and requested a different display typeface; specifically chose revision V6.1, not V7. Manrope Bold replaces Fraunces in headings and display numerals, preserving DM Sans body text, color palette, text, links, visual components, responsive layout and image assets. V6 remains intact.
 
-## Pages
+## V6.2 revision
+Brand voice is corporate (we), not a claim of a human team. Leonardo Fossi is the founder. His provided portrait is placed in the Home founder card and About section without retouching. First-view hero, typography, colors and structure remain intact. Review privately. Do not upload the portrait to the public repository without explicit permission.
 
-| Page | Description | Link |
-|------|-------------|------|
-| **Home** | Hero (KPIs + badge media), services trio, dark approach loop, case snapshots, advisors, insights, gradient CTA | [index.html](index.html) |
-| **About** | Story + KPIs, dark approach loop, principles trio, team (3), timeline + CTA | [about.html](about.html) |
-| **Services** | Three practices (Growth/Operations/Organization), approach loop, case snapshots, engagement shape + CTA | [services.html](services.html) |
-| **Contact** | Working-session form (`[data-form]` + `.form-ok/.form-err`) + contact info + process timeline | [contact.html](contact.html) |
-
----
-
-## Design Distinction
-
-**This template was authored fresh for a consulting/business subject and diverges from sibling templates on all 6 divergence axes:**
-
-| Axis | CONSULT (this template) | Siblings (SUCRÉ, FORGE, MERIDIAN, CHEFER) |
-|------|-------------------------|--------------------------------------------|
-| **Hero composition** | Two-column **boardroom hero**: eyebrow + serif display with blue italic `em` + lead on the left, KPI 3-up (`data-count`) + CTAs below; **media card** (4/3, badge with tick) on the right. Ink/slate + blue accent. | SUCRÉ: floating counter card with sprinkle dots. FORGE: blueprint grid + spec sheet. MERIDIAN: masthead + ticker + lead. CHEFER: chef portrait + dish. None use KPI cards or a badge-anchored media card. |
-| **Layout grammar** | **Advisory dossier**: header (sticky blur, pill nav) → hero → services trio → dark approach loop (3 steps, bar) → case cards → advisors → insights → gradient CTA → dark footer. Every section reads like a working dossier. | SUCRÉ: ribbon → counter → offer band → menu board. FORGE: spec bar → hazard stripe → blueprint cards. MERIDIAN: editorial multi-column. CHEFER: menu + chef. None use an approach loop or case snapshot cards. |
-| **Typography personality** | **Instrument Serif** (sharp, editorial display) + **Inter** (body). `display` class with tight tracking (-.02em), eyebrow (11px, .14em, blue), italic `em` for the hero hook. | SUCRÉ: Fraunces + DM Sans + Caveat hand. FORGE: Chakra Petch industrial. MERIDIAN: Newsreader/Archivo newsprint. CHEFER: serif + sans. No sibling uses Instrument Serif + blue italic hook. |
-| **Color logic** | **Ink / slate / muted / blue / blue-soft** — deep navy ink, slate body, electric blue primary with soft wash and ring, 16px radius, pill buttons, soft shadows. Dark approach/CTA/footer provide contrast. | SUCRÉ: cream/cocoa/raspberry/butter. FORGE: safety yellow/steel/rust. MERIDIAN: paper/ink/accent red. CHEFER: warm chef palette. None use ink + electric blue system with dark loop + gradient CTA. |
-| **Motion signature** | **Deck slide from right** — `translateX(24px)` → none (500ms ease). **Count-up** — `requestAnimationFrame` eased numbers for KPIs/steps (`[data-count]`). Threshold 0.14 reveals + 0.5 counters. | SUCRÉ: sugar pop + float 4.5s. FORGE: hazard stripe shift 1.2s. MERIDIAN: ticker + clip-path wipe. CHEFER: fade-up. None use horizontal slide or count-up. |
-| **Section inventory** | Sticky header → hero (KPIs) → services (3, icon + bullets) → approach (dark, 3 steps) → cases (3, pills) → team (3, chips) → posts (3, pills) → gradient CTA (blue→indigo→sky) → footer (4-col). Cases + posts are sibling-unique. | SUCRÉ: ribbon + counter + offer + menu board + micro-cart. FORGE: portfolio filterbar + spec-list. MERIDIAN: ticker + feed + rail. CHEFER: dishes + chef bio. No sibling has approach loop + case snapshots + insights posts. |
-
-**Bottom line:** Strip the colors from CONSULT and any sibling — they share zero layout grammar, component set, or motion vocabulary. This is a boardroom dossier, not a patisserie counter, jobsite, or newspaper.
-
----
-
-## Features
-
-- **Boardroom hero** — KPI 3-up with `data-count` count-up + badge-anchored media card
-- **Service trio** — icon pill + bullets + link, hover via card shadow
-- **Dark approach loop** — Diagnose → Design → Deliver, 3 steps with bar + count
-- **Case snapshots** — image + pills + foot metrics, hover scale
-- **Team cards** — portrait + role + chips
-- **Insights posts** — image + pill + title, link to services
-- **Gradient CTA** — blue → indigo → sky, radial highlight, ghost + dark buttons
-- **Contact form** — `[data-form]` with `.form-ok` / `.form-err`, required name/email/message, no `alert()`
-- **Sticky header** — backdrop blur, pill nav, burger drawer at 720px, auto-active via `location.pathname`
-- **Scroll reveals** — IntersectionObserver, `.reveal.in` deck slide from right
-- **Footer year** — `[data-year]` auto-fills current year
-- **Reduced motion** — disables reveals, keeps content visible
-- **Original imagery** — 9 source images in `assets/img/`: `carousel-1..2.jpg`, `blog-1..3.jpg`, `team-1..3.jpg`, `Consult.jpg`
-
----
-
-## Quick Start
-
-```bash
-# No install, no build — just open
-open index.html
-# or serve locally
-npx serve .
-```
-
----
-
-## File Structure
-
-```
-consulting-html-template/
-├── index.html          # Home
-├── about.html          # About — story, approach, team, timeline
-├── services.html       # Services — 3 practices + cases + engagement shape
-├── contact.html        # Contact — working-session form + info
-├── assets/
-│   ├── css/
-│   │   └── base.css    # Bespoke design system
-│   ├── js/
-│   │   └── main.js     # Bespoke interactions
-│   └── img/            # 9 original images (carousel, blog, team, Consult)
-└── README.md           # This file
-```
-
----
-
-## Customization
-
-- **Colors:** Edit `:root` tokens in `assets/css/base.css` — `--ink`, `--slate`, `--muted`, `--blue`, `--blue-700`, `--blue-soft`, `--accent`
-- **Fonts:** Swap Google Fonts `@import` in `assets/css/base.css` and update `.display` / `body` families
-- **Sections:** Add/remove `.service-card`, `.case`, `.person`, `.post`, `.approach`, `.cta` blocks
-- **KPIs:** Duplicate `.kpi` inside `.kpis`, set `data-count` / `data-suffix` / `data-prefix` for count-up
-- **Form:** Edit fields in `contact.html` — validation is `FormData` + regex + inline `.form-ok/.form-err` (see `assets/js/main.js`)
-- **Header/Footer:** Edit `.header__inner` + `.mobile` + `.footer__grid` — keep `[data-nav]` and `[data-year]` for JS
-
----
-
-## Browser Support
-
-Modern evergreen browsers (Chrome 90+, Firefox 88+, Safari 14+, Edge 90+).  
-Graceful degradation: CSS custom properties, Grid, Flex, `clamp()`, `IntersectionObserver`.
-
----
-
-## Credits
-
-- **Images:** Original source assets (included in `assets/img/`)
-- **Fonts:** Instrument Serif, Inter, Newsreader — all SIL OFL via Google Fonts
-- **Icons:** Inline Unicode (◈ ⬡ ◎ ✓) — no icon font
-
----
-
-Let's Build Something Together 🚀  
-https://tally.so/r/q4q1L9
+## V6.2 identity update — 2026-12-29
+Criterial Strategy and bilingual slogans applied consistently to the existing V6.2 review without a version increment. Prior review history is retained. The founder portrait remains in the private candidate only pending explicit approval for a public GitHub repository.
