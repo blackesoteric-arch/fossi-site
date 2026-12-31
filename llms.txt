@@ -14,7 +14,7 @@ Agent capabilities cover opportunity identification, prepared execution support 
 Prospect research, integrations, customer reactivation and other capabilities require separate assessment and agreed scope.
 
 ## Control
-Fully remote, English and Spanish. Each action and outgoing message requires individual client approval, and the client's team handles sending. Client retains business, pricing, scheduling, clinical, legal and technical decisions. No promised sales, automatic sending, unapproved integrations, public pricing or definitive service commitments; scope, costs, channels and permissions agreed first.
+Fully remote; availability and scope are agreed before work starts. Each action and outgoing message requires individual client approval, and the client's team handles sending. Client retains business, pricing, scheduling, clinical, legal and technical decisions. No promised sales, automatic sending, unapproved integrations, public pricing or definitive service commitments; scope, costs, channels and permissions agreed first.
 
 ## Review pages
 EN: index.html, services.html, how-it-works.html, about.html, contact.html, privacy.html.
