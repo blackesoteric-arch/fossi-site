@@ -225,3 +225,26 @@ html:not(.js) .menu-toggle,html:not(.js) .contact-copy-button{display:none}
 @media(max-width:1000px){.industry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:630px){.industry-grid,.profit-grid{grid-template-columns:1fr}.industry-other{align-items:stretch;flex-direction:column;padding:18px;gap:14px}.industry-other .btn{width:100%}.profit-detail{padding:12px}.profit-table th,.profit-table td{padding:8px 4px}.v64-hero-title{font-size:clamp(2.15rem,8vw,3.6rem)}}
 @media(prefers-reduced-motion:reduce){.industry-card{transition:none}}
+
+/* V6.4: homepage title, uppercase, more breathing room; do not hyphenate words. */
+.hero-copy h1.v64-hero-title {
+  font-size: clamp(2.25rem, 3.85vw, 4rem);
+  line-height: 1.16;
+  letter-spacing: -.025em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  hyphens: none;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.hero-copy h1.v64-hero-title em { display:block; margin-top:.18em; }
+@media (max-width: 760px) {
+  .hero-copy h1.v64-hero-title {
+    font-size: clamp(1.95rem, 8.4vw, 3.4rem);
+    line-height: 1.18;
+    text-wrap: wrap;
+  }
+}
+@media (max-width: 360px) {
+  .hero-copy h1.v64-hero-title { font-size: 1.85rem; }
+}
