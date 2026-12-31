@@ -212,3 +212,7 @@ html:not(.js) .menu-toggle,html:not(.js) .contact-copy-button{display:none}
 .report-visual img{border:0;background:#e9eee1}
 #report-example{scroll-margin-top:100px}
 @media(max-width:690px){.agent-overview,.report-overview{grid-template-columns:minmax(0,1fr);gap:22px}.agent-overview{margin-bottom:22px}.agent-overview>.section-head h2{max-width:none}.editorial-visual img{border-radius:10px}.report-overview{margin-top:24px;padding-top:22px}}
+
+
+/* Keep mobile menu touch targets stationary during the entrance. */
+@keyframes criterial-panel-in{from{opacity:.55}to{opacity:1}}
