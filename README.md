@@ -40,3 +40,5 @@ V6.4 review maintenance: benefit-focused bilingual demo, two fictional cases, ap
 V6.4 review maintenance: location-neutral service copy, remote collaboration retained; language selector and translations remain unchanged.
 
 V6.4 review maintenance: interactive demo and its entry links removed on request; prior revision preserved. Industry examples and report illustration retained.
+
+V6.4 review maintenance: removed six industry example disclosures on each homepage; retained industry categories and short needs descriptions. Added website design, redesign and maintenance as a distinct service in EN/ES homepage and Services. No unverified market statistics.
