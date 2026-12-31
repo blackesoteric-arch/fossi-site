@@ -28,3 +28,148 @@ html:not(.js) .menu-toggle,html:not(.js) .contact-copy-button{display:none}
 .footer .brand-slogan{color:var(--accent);font-weight:700;line-height:1.4}
 .footer .brand-slogan+p{margin-top:9px}
 @media(max-width:690px){.hero-copy .brand-slogan{margin-top:14px}.hero-copy .brand-slogan+.lead{margin-top:10px}}
+
+/* V6.3 Motion 02 */
+.mobile-nav a[aria-current="page"] {
+  color: var(--green-dark);
+  text-decoration: underline;
+  text-underline-offset: .28em;
+}
+
+.service-card:focus-within {
+  border-color: var(--green);
+}
+
+.motion-disclosure {
+  margin-top: 16px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--white);
+}
+
+.motion-disclosure > summary {
+  min-height: 44px;
+  padding: 10px 14px;
+  color: var(--green-dark);
+  font-size: .92rem;
+  background: #edf2e6;
+  border-radius: 8px;
+}
+
+.motion-disclosure[open] > summary {
+  background: #e1ecd8;
+}
+
+.motion-panel-body {
+  padding: 4px 14px 14px;
+}
+
+.motion-panel-body .example-meta {
+  margin-top: 0;
+  border-top: 0;
+  padding-top: 10px;
+  flex-wrap: wrap;
+}
+
+.motion-panel-body .bullets {
+  margin-top: 10px;
+}
+
+.motion-close:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 6px 10px;
+  background: var(--white);
+  color: var(--green-dark);
+  border: 1px solid var(--green);
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+.motion-disclosure > summary:hover,
+.motion-close:not([hidden]):hover {
+  background: #d8e8ce;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(.btn, .menu-toggle, .contact-copy-button, .language a, .motion-close, .motion-disclosure > summary) {
+    transition: background-color 150ms ease-out;
+  }
+
+  .mobile-nav.open {
+    animation: criterial-panel-in 190ms ease-out;
+  }
+
+  .motion-enter {
+    animation: criterial-enter 620ms cubic-bezier(.22,.61,.36,1);
+  }
+}
+
+@keyframes criterial-panel-in {
+  from { transform: translateY(-8px); }
+  to { transform: none; }
+}
+
+@keyframes criterial-enter {
+  from { opacity: .50; transform: translateY(38px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* V6.3 Motion 02 R2 — deliberate movement, only real controls are interactive. */
+.motion-disclosure { border-color: #adc3a9; }
+.motion-disclosure > summary {
+  background: #e4edda;
+  color: var(--green-dark);
+  gap: 12px;
+}
+.motion-disclosure > summary::after {
+  content: "+";
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: var(--green-dark);
+  color: var(--white);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.motion-disclosure[open] > summary { background: #cfe3b9; }
+.motion-disclosure[open] > summary::after { content: "−"; }
+.motion-disclosure > summary:hover { background: #d6e6c5; }
+@media (prefers-reduced-motion: no-preference) {
+  html.js .hero-copy h1, html.js .page-hero h1 {
+    animation: criterial-title-in 650ms cubic-bezier(.22,.61,.36,1);
+  }
+  html.js .hero-media img {
+    animation: criterial-photo-in 850ms cubic-bezier(.22,.61,.36,1);
+  }
+  .motion-disclosure > summary::after {
+    transition: transform 300ms cubic-bezier(.22,.61,.36,1);
+  }
+  .motion-disclosure[open] > summary::after { transform: rotate(180deg); }
+  :is(.btn, .motion-close:not([hidden]), .menu-toggle, .contact-copy-button) {
+    transition: transform 180ms ease-out, background-color 180ms ease-out, color 180ms ease-out;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    :is(.btn, .motion-close:not([hidden]), .menu-toggle, .contact-copy-button):hover {
+      transform: translateY(-2px);
+    }
+  }
+  :is(.btn, .motion-close:not([hidden]), .menu-toggle, .contact-copy-button):active {
+    transform: scale(.975);
+  }
+}
+@keyframes criterial-title-in {
+  from { opacity: .58; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes criterial-photo-in {
+  from { transform: scale(1.065); }
+  to { transform: none; }
+}
