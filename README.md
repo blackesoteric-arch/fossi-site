@@ -38,3 +38,5 @@ Criterial Strategy and bilingual slogans applied consistently to the existing V6
 V6.4 review maintenance: benefit-focused bilingual demo, two fictional cases, approval/hold/reset; internal procedure and detailed profitability calculation kept in project history, not presented on live pages. No commercial launch.
 
 V6.4 review maintenance: location-neutral service copy, remote collaboration retained; language selector and translations remain unchanged.
+
+V6.4 review maintenance: interactive demo and its entry links removed on request; prior revision preserved. Industry examples and report illustration retained.
