@@ -16,3 +16,117 @@ document.documentElement.classList.add('js');
   catch{status.textContent=copy.dataset.failure;}
  });}
 })();
+
+// Animate below-fold introductions once, without hiding content before entry.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const headings = document.querySelectorAll('main section .section-head');
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      observer.unobserve(entry.target);
+      if (!reducedMotion.matches && !entry.target.contains(document.activeElement)) {
+        entry.target.classList.add('motion-enter');
+      }
+    }
+  }, { threshold: 0.2 });
+
+  for (const heading of headings) {
+    if (heading.getBoundingClientRect().top >= window.innerHeight - 60) {
+      observer.observe(heading);
+    }
+  }
+})();
+
+// The native disclosure is the fallback for reduced motion and without JS.
+(function () {
+  if (!Element.prototype.animate) return;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  const header = document.querySelector('.header');
+
+  for (const details of document.querySelectorAll('.motion-disclosure')) {
+    const summary = details.querySelector('summary');
+    const panel = details.querySelector('.motion-panel');
+    const body = details.querySelector('.motion-panel-body');
+    const close = details.querySelector('.motion-close');
+    let opening = details.open;
+    let running = [];
+
+    function clearAnimations() {
+      for (const animation of running) animation.cancel();
+      running = [];
+      panel.style.removeProperty('overflow');
+    }
+
+    function keepSummaryVisible() {
+      requestAnimationFrame(() => {
+        if (details.open || document.activeElement !== summary) return;
+        const rect = summary.getBoundingClientRect();
+        const top = Math.max(0, header?.getBoundingClientRect().bottom ?? 0);
+        const bottom = window.innerHeight;
+        const gap = 6;
+        if (rect.top < top) {
+          window.scrollBy({ top: rect.top - top - gap, behavior: 'instant' });
+        } else if (rect.bottom > bottom) {
+          window.scrollBy({ top: rect.bottom - bottom + gap, behavior: 'instant' });
+        }
+      });
+    }
+
+    function toggle(open, returnFocus) {
+      if (returnFocus) summary.focus({ preventScroll: true });
+      const height = details.open ? panel.getBoundingClientRect().height : 0;
+      opening = open;
+      clearAnimations();
+      if (reduced.matches) {
+        details.open = open;
+        if (!open) keepSummaryVisible();
+        return;
+      }
+
+      details.open = true;
+      const duration = open ? 540 : 400;
+      const easing = 'cubic-bezier(.22,.61,.36,1)';
+      const endHeight = open ? body.getBoundingClientRect().height : 0;
+      panel.style.overflow = 'hidden';
+      const slide = panel.animate(
+        [{ height: height + 'px' }, { height: endHeight + 'px' }],
+        { duration, easing, fill: 'both' }
+      );
+      running = [
+        slide,
+        body.animate(
+          open
+            ? [{ opacity: .48, transform: 'translateY(30px)' }, { opacity: 1, transform: 'none' }]
+            : [{ opacity: 1, transform: 'none' }, { opacity: .48, transform: 'translateY(-20px)' }],
+          { duration, easing, fill: 'both' }
+        )
+      ];
+      slide.onfinish = () => {
+        details.open = opening;
+        clearAnimations();
+        if (!opening) keepSummaryVisible();
+      };
+    }
+
+    close.hidden = false;
+    summary.addEventListener('click', (event) => {
+      event.preventDefault();
+      toggle(!opening, false);
+    });
+    close.addEventListener('click', () => toggle(false, true));
+    details.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && details.open) {
+        event.preventDefault();
+        toggle(false, true);
+      }
+    });
+    reduced.addEventListener('change', () => {
+      clearAnimations();
+      details.open = opening;
+      if (!opening) keepSummaryVisible();
+    });
+  }
+})();
