@@ -10,7 +10,7 @@ Criterial Strategy is a founder-led remote consultancy directed by Leonardo Foss
 
 ## Industry examples
 Property and trades; automotive; restaurants and hospitality; beauty and wellness; medical and dental offices (administrative only); professional services (including real estate, legal offices and independent businesses). Other industries assessed by fit. These are illustrative, not proof of client work or validated capacity, and each project is different.
-Example roles: intake and opportunity analysis; record verification and follow-up; quality/control and reporting. Examples include a local-only bilingual simulation of an inquiry, a conflicting painting quote that blocks approval until an authorized version is confirmed, an administrative dental inquiry and fictional contribution analysis. No real customer data, live AI system, message submission or client results.
+Agent capabilities cover opportunity identification, prepared execution support and human-reviewed visibility. Two fictional, local-only examples illustrate the client’s decision without exposing the internal workflow. No real customer data, live AI system, message submission or client results.
 Prospect research, integrations, customer reactivation and other capabilities require separate assessment and agreed scope.
 
 ## Control
