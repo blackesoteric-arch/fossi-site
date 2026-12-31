@@ -19,4 +19,4 @@ Fully remote, English and Spanish. Each action and outgoing message requires ind
 ## Review pages
 EN: index.html, services.html, how-it-works.html, about.html, contact.html, privacy.html.
 ES: es/index.html, es/services.html, es/how-it-works.html, es/about.html, es/contact.html, es/privacy.html.
-LinkedIn is the provisional contact channel; no live form, booking, analytics, storage or external data connection. Domain, trademark, final contact route and production privacy policy remain pending. 
+Email is the planned contact channel (placeholder mailbox inactive); no live form, booking, analytics, storage or external data connection. Domain, trademark, final contact route and production privacy policy remain pending. 
