@@ -197,3 +197,22 @@ html:not(.js) .menu-toggle,html:not(.js) .contact-copy-button{display:none}
 @media(max-width:359px){.header-actions{gap:4px}.wordmark{font-size:1.09rem}.role-table th,.role-table td{padding:10px 8px}}
 
 @media(max-width:690px){.page-hero h1,.hero-copy h1,.section-head h2{overflow-wrap:anywhere;hyphens:auto}}
+
+/* V6.3 visual edition — conceptual team illustration and bilingual report sample. */
+.agent-overview,.report-overview{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:36px;align-items:center;margin-bottom:30px}
+.agent-overview>.section-head{display:block;margin:0}
+.agent-overview>.section-head p{max-width:57ch;margin-top:18px;justify-self:start}
+.agent-overview>.section-head h2{max-width:23ch}
+.editorial-visual{min-width:0;margin:0}
+.editorial-visual img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);object-fit:contain}
+.editorial-visual figcaption{font-size:.79rem;line-height:1.45;color:var(--muted);margin-top:8px}
+.report-overview{padding-top:25px;border-top:1px solid var(--line);margin:30px 0 0;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+.report-overview h3{font-family:"Manrope","DM Sans",Arial,sans-serif;font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.12;margin-bottom:13px}
+.report-overview p{max-width:48ch}
+.report-visual img{border:0;background:#e9eee1}
+#report-example{scroll-margin-top:100px}
+@media(max-width:690px){.agent-overview,.report-overview{grid-template-columns:minmax(0,1fr);gap:22px}.agent-overview{margin-bottom:22px}.agent-overview>.section-head h2{max-width:none}.editorial-visual img{border-radius:10px}.report-overview{margin-top:24px;padding-top:22px}}
+
+
+/* Keep mobile menu touch targets stationary during the entrance. */
+@keyframes criterial-panel-in{from{opacity:.55}to{opacity:1}}
