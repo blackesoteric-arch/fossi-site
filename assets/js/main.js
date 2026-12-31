@@ -130,3 +130,34 @@ document.documentElement.classList.add('js');
     });
   }
 })();
+
+// WD-DEMO-05: local decisions only; no submissions, storage or network calls.
+(function () {
+  for (const demo of document.querySelectorAll('[data-demo]')) {
+    const controls = demo.querySelector('.demo-controls');
+    const choices = [...demo.querySelectorAll('[data-demo-select]')];
+    const cases = [...demo.querySelectorAll('[data-demo-case]')];
+    if (!controls || choices.length !== cases.length || !choices.length) continue;
+    function show(index) {
+      choices.forEach((choice, i) => choice.setAttribute('aria-pressed', String(i === index)));
+      cases.forEach((record, i) => { record.hidden = i !== index; });
+    }
+    for (const [i, choice] of choices.entries()) {
+      choice.addEventListener('click', () => show(i));
+    }
+    for (const record of cases) {
+      const actions = record.querySelector('.demo-actions');
+      const status = actions.querySelector('[data-demo-status]');
+      for (const button of actions.querySelectorAll('[data-demo-action]')) {
+        button.addEventListener('click', () => {
+          const state = button.dataset.demoAction;
+          status.textContent = status.dataset[state];
+          status.dataset.state = state;
+        });
+      }
+      actions.hidden = false;
+    }
+    show(0);
+    controls.hidden = false;
+  }
+})();
