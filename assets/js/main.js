@@ -131,7 +131,7 @@ document.documentElement.classList.add('js');
   }
 })();
 
-// WD-DEMO-05: local decisions only; no submissions, storage or network calls.
+// WD-DEMO-06: local simulations; blocking requires explicit fictional confirmation.
 (function () {
   for (const demo of document.querySelectorAll('[data-demo]')) {
     const controls = demo.querySelector('.demo-controls');
@@ -142,20 +142,51 @@ document.documentElement.classList.add('js');
       choices.forEach((choice, i) => choice.setAttribute('aria-pressed', String(i === index)));
       cases.forEach((record, i) => { record.hidden = i !== index; });
     }
-    for (const [i, choice] of choices.entries()) {
-      choice.addEventListener('click', () => show(i));
-    }
+    for (const [i, choice] of choices.entries()) choice.addEventListener('click', () => show(i));
     for (const record of cases) {
       const actions = record.querySelector('.demo-actions');
       const status = actions.querySelector('[data-demo-status]');
+      const requiresConfirmation = record.dataset.demoBlocked === 'true';
+      const confirmation = record.querySelector('[data-demo-confirm]');
+      const blockExplanation = record.querySelector('[data-block-explanation]');
+      const ready = record.querySelector('[data-demo-ready]');
+      let verified = !requiresConfirmation;
+      function updateStatus(state) {
+        status.textContent = status.dataset[state];
+        status.dataset.state = state;
+      }
+      function lock() {
+        verified = false;
+        ready.hidden = true;
+        actions.hidden = true;
+        blockExplanation.hidden = false;
+        confirmation.hidden = false;
+        updateStatus('pending');
+      }
+      if (requiresConfirmation) {
+        if (!confirmation || !blockExplanation || !ready) continue;
+        lock();
+        confirmation.addEventListener('click', () => {
+          verified = true;
+          blockExplanation.hidden = true;
+          ready.hidden = false;
+          actions.hidden = false;
+          updateStatus('pending');
+          actions.querySelector('[data-demo-action="approved"]').focus();
+        });
+      } else actions.hidden = false;
       for (const button of actions.querySelectorAll('[data-demo-action]')) {
         button.addEventListener('click', () => {
+          if (!verified) return;
           const state = button.dataset.demoAction;
-          status.textContent = status.dataset[state];
-          status.dataset.state = state;
+          if (requiresConfirmation && state === 'pending') {
+            lock();
+            confirmation.focus();
+            return;
+          }
+          updateStatus(state);
         });
       }
-      actions.hidden = false;
     }
     show(0);
     controls.hidden = false;
