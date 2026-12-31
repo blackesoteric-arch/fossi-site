@@ -1,18 +1,24 @@
-# Criterial Strategy — V6.2 private review (working brand)
-> Commercial strategy and AI-assisted execution for service businesses. This is a private, unapproved review; do not index or treat it as the final public service offer.
+# Criterial Strategy — V6.3 review (working brand)
+> Commercial strategy and AI-assisted execution for service businesses. This is a review site pending approval; do not index or treat it as the final public service offer.
 
 ## Brand
 - English: Human-led strategy. AI agents at work.
 - Español: Estrategia con criterio humano. Agentes de IA en acción.
 
 ## Strategy first
-Criterial Strategy, a founder-led consultancy directed by Leonardo Fossi, helps business owners decide what to offer, who to pursue and which commercial opportunities to prioritize. AI assistants support research, follow-up drafts, permission-based customer reactivation and progress reporting under his direction.
+Criterial Strategy, a founder-led consultancy directed by Leonardo Fossi, helps business owners decide what to offer, who to pursue and which commercial opportunities to prioritize. AI assistants support prioritization of existing inquiries and quotes, follow-up drafts and weekly exception reports under his direction.
+
+## AI agent roles and pilot
+- Configurable initial roles: intake, opportunity analysis, record verification, follow-up drafting, quality and control, reporting.
+- Deliverables: diagnostic of one authorized workflow, agreed working list and drafts, weekly decision report with exceptions.
+- Prospect research and customer reactivation are possible separate expansions subject to assessment and agreed scope.
+- Roles support the founder-led service; they do not imply six separate subscriptions or guaranteed results.
 
 ## Delivery and control
 - Fully remote, English and Spanish; primarily United States, with Europe as an additional market.
 - Video conversations and review of examples and tools the client authorizes.
 - Define priorities, agree scope, implement and review observed progress.
-- Each outgoing message requires individual client approval before it is sent in their name.
+- Each action and outgoing message requires individual client approval before it is sent in their name.
 - No guaranteed outcomes, unapproved integrations, public prices or promised delivery times. Scope, terms, channel consent and limits must be agreed.
 
 ## Review pages
