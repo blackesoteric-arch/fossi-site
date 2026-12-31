@@ -1,29 +1,22 @@
-# Criterial Strategy — V6.3 review (working brand)
-> Commercial strategy and AI-assisted execution for service businesses. This is a review site pending approval; do not index or treat it as the final public service offer.
+# Criterial Strategy — V6.4 review (working brand)
+> Commercial strategy and AI agents designed around each business. Public review site, no commercial launch or indexation.
 
 ## Brand
 - English: Human-led strategy. AI agents at work.
 - Español: Estrategia con criterio humano. Agentes de IA en acción.
 
-## Strategy first
-Criterial Strategy, a founder-led consultancy directed by Leonardo Fossi, helps business owners decide what to offer, who to pursue and which commercial opportunities to prioritize. AI assistants support prioritization of existing inquiries and quotes, follow-up drafts and weekly exception reports under his direction.
+## Strategy and implementation
+Criterial Strategy is a founder-led remote consultancy directed by Leonardo Fossi. The diagnostic identifies opportunities, workflow bottlenecks, constraints and fit. We propose a specific project, agree deliverables, responsibilities, access, scope and costs, then configure only the roles needed and support approved execution. Review observable progress, exceptions and priorities.
 
-## AI agent roles and pilot
-- Configurable initial roles: intake, opportunity analysis, record verification, follow-up drafting, quality and control, reporting.
-- Deliverables: diagnostic of one authorized workflow, agreed working list and drafts, weekly decision report with exceptions.
-- Prospect research and customer reactivation are possible separate expansions subject to assessment and agreed scope.
-- Roles support the founder-led service; they do not imply six separate subscriptions or guaranteed results.
+## Industry examples
+Property and trades; automotive; restaurants and hospitality; beauty and wellness; medical and dental offices (administrative only); professional services (including real estate, legal offices and independent businesses). Other industries assessed by fit. These are illustrative, not proof of client work or validated capacity, and each project is different.
+Example roles: intake and opportunity analysis; record verification and follow-up; quality/control and reporting. Examples include a local-only bilingual simulation of an inquiry, a conflicting painting quote that blocks approval until an authorized version is confirmed, an administrative dental inquiry and fictional contribution analysis. No real customer data, live AI system, message submission or client results.
+Prospect research, integrations, customer reactivation and other capabilities require separate assessment and agreed scope.
 
-## Delivery and control
-- Fully remote, English and Spanish; primarily United States, with Europe as an additional market.
-- Video conversations and review of examples and tools the client authorizes.
-- Define priorities, agree scope, implement and review observed progress.
-- Each action and outgoing message requires individual client approval before it is sent in their name.
-- No guaranteed outcomes, unapproved integrations, public prices or promised delivery times. Scope, terms, channel consent and limits must be agreed.
+## Control
+Fully remote, English and Spanish. Each action and outgoing message requires individual client approval, and the client's team handles sending. Client retains business, pricing, scheduling, clinical, legal and technical decisions. No promised sales, automatic sending, unapproved integrations, public pricing or definitive service commitments; scope, costs, channels and permissions agreed first.
 
 ## Review pages
-- English: index.html, services.html, how-it-works.html, about.html, contact.html, privacy.html
-- Spanish: es/index.html, es/services.html, es/how-it-works.html, es/about.html, es/contact.html, es/privacy.html
-
-## Contact status
-LinkedIn profile link is the proposed interim channel. No active form, booking, analytics or external data connection. The brand is approved for design review; domain and trademark clearance, final contact destination and privacy policy remain subject to approval.
+EN: index.html, services.html, how-it-works.html, about.html, contact.html, privacy.html.
+ES: es/index.html, es/services.html, es/how-it-works.html, es/about.html, es/contact.html, es/privacy.html.
+LinkedIn is the provisional contact channel; no live form, booking, analytics, storage or external data connection. Domain, trademark, final contact route and production privacy policy remain pending. 

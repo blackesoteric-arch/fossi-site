@@ -1,3 +1,7 @@
+# V6.4 — Criterial Strategy | Review site (working brand)
+
+V6.4 is a candidate review revision based on main 7058c74a8fe7d6c110dcba8f5c25e4779f417f17 (V6.3). Commercial strategy and AI agents tailored to each business; six industry families with fictional examples; diagnostic and individually scoped projects; three macrofunctions with six example roles. The local-only example includes a blocked painting quote that requires a fictional version confirmation before approval, an administrative dental scenario and a deterministic fictional contribution comparison. No new data collection, live AI, integration, contact submission, prices, commercial launch or indexation. The previous V6.3 review remains recoverable by reverting this revision; the older design history follows.
+
 # V6.2 — Criterial Strategy | Private review (working brand)
 
 This candidate evolves the existing HTML/CSS/vanilla JS multipage repository from main commit `bab1566b039051c694a7708f76715a0e5f3c9cb4`. It retains established routes plus bilingual How it works and Privacy review notices. The original main branch is not modified. No new framework, hosting, booking integration or analytics.
