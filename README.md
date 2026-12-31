@@ -33,3 +33,6 @@ Brand voice is corporate (we), not a claim of a human team. Leonardo Fossi is th
 
 ## V6.2 identity update — 2026-12-29
 Criterial Strategy and bilingual slogans applied consistently to the existing V6.2 review without a version increment. Prior review history is retained. The founder portrait remains in the private candidate only pending explicit approval for a public GitHub repository.
+
+
+V6.4 review maintenance: benefit-focused bilingual demo, two fictional cases, approval/hold/reset; internal procedure and detailed profitability calculation kept in project history, not presented on live pages. No commercial launch.
